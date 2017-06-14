@@ -1,0 +1,5 @@
+0 5-23 * * * sh /home/web/audio_recorder/audio-recorder.sh "hlsvariant://http://fm93-lh.akamaihd.net/i/studioaudio_1@393666/master.m3u8" "/home/web/radioego_content/fm93/fm93" 3600
+0 5-23 * * * sh /home/web/audio_recorder/audio-recorder.sh "hlsvariant://http://985-lh.akamaihd.net/i/studioaudio_1@393647/master.m3u8" "/home/web/radioego_content/985/985" 3600
+0 5-23 * * * sh /home/web/audio_recorder/audio-recorder.sh "httpstream://http://icecast-choi.rncm.ca/choi.aac" "/home/web/radioego_content/choi/choi" 3600
+0 5-23 * * * sh /home/web/audio_recorder/audio-recorder.sh "httpstream://http://icecast-cklx.rncm.ca/cklx.aac" "/home/web/radioego_content/chlx/chlx" 3600
+0 5-23 * * * sh /home/web/audio_recorder/audio-recorder.sh "httpstream://http://78.46.192.120:8000/cfel.mp3" "/home/web/radioego_content/blvd/blvd" 3600
